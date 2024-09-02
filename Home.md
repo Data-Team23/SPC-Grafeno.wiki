@@ -3,5 +3,5 @@ Abaixo você encontrará uma lista de documentações e guias que podem ajudá-l
 
 ## Documentações
 
-1. [Padronização de Commits](#padronizacao-de-commits)
+1. [Padronização de Commits](https://github.com/Data-Team23/SPC-Grafeno/wiki/Padronização-de-Commits)
 

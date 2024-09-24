@@ -1,28 +1,28 @@
-## Padronização de Commits
+## How was the commit standard established in GitHub?
 
-### Estrutura do Commit
-Cada commit deve seguir a seguinte estrutura:
+### Commit Structure
+Each commit must follow the following structure:
 
-<tipo>(escopo opcional): <descrição breve>
+<type>(optional scope): <brief description>
 
-<mensagem detalhada (opcional)>
+<detailed message (optional)>
 
-### Tipos de Commit
+### Commit Types
 
-Aqui estão alguns dos tipos mais comuns que utilizo:
+Here are some of the most common types used:
 
-- **feat**: Adição de uma nova funcionalidade.
-- **fix**: Correção de um bug.
-- **docs**: Mudanças na documentação.
-- **style**: Mudanças de formatação, como indentação, espaços em branco, etc.
-- **refactor**: Refatoração de código que não altera funcionalidade externa.
-- **test**: Adição ou modificação de testes.
-- **chore**: Tarefas que não afetam o código, como mudanças de configuração ou atualização de pacotes.
+- **feat**: Addition of a new feature.
+- **fix**: Bug fix.
+- **docs**: Documentation changes.
+- **style**: Formatting changes such as indentation, whitespace, etc.
+- **refactor**: Code refactoring that does not change external functionality.
+- **test**: Addition or modification of tests.
+- **chore**: Tasks that do not affect the code, such as configuration changes or package updates.
 
-### Exemplos de Commits
+### Commit Examples
 
-- `feat: implementar autenticação via JWT`
-- `fix: corrigir bug no endpoint de login`
-- `docs: atualizar informações sobre o setup do projeto`
+- `feat: implement JWT authentication`
+- `fix: fix bug in login endpoint`
+- `docs: update project setup information`
 
 ---

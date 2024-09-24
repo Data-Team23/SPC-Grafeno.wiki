@@ -1,4 +1,4 @@
-## How was the commit standard established in GitHub?
+## Commit Standardization
 
 ### Commit Structure
 Each commit must follow the following structure:

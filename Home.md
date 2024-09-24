@@ -9,7 +9,7 @@ In this documentation, you will discover how you can start configuring your syst
 
 ### Index
 
-1. [How was the commit standard established in GitHub?](https://github.com/Data-Team23/SPC-Grafeno/wiki/How-was-the-commit-standard-established-in-GitHub%3F)
+1. [How was the commit standard established in GitHub?](https://github.com/Data-Team23/SPC-Grafeno/wiki/1.-How-was-the-commit-standard-established-in-GitHub%3F)
 2. How can one configure the system to run the Backend?
 3. How can one configure the system to run the Frontend?
 4. How was the data analysis conducted?

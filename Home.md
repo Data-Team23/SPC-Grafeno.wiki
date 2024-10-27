@@ -15,5 +15,5 @@ In this documentation, readers will discover how they can start configuring thei
 2. [How can one configure the system to run the Backend?](https://github.com/Data-Team23/SPC-Grafeno/wiki/2.-How-can-one-configure-the-system-to-run-the-Backend%3F)
 3. [How can one configure the system to run the Frontend?](https://github.com/Data-Team23/SPC-Grafeno/wiki/3.-How-can-one-configure-the-system-to-run-the-Frontend%3F)
 4. [How was the data analysis conducted?](https://github.com/Data-Team23/SPC-Grafeno/wiki/4.-How-was-the-data-analysis-conducted%3F)
-5. [Development of Artificial Intelligence - Classification](https://github.com/Data-Team23/SPC-Grafeno/wiki/5.--Development-of-Artificial-Intelligence-%E2%80%90-Classification)
+5. [Development of Artificial Intelligence - Clustering](https://github.com/Data-Team23/SPC-Grafeno/wiki/5.--Development-of-Artificial-Intelligence-%E2%80%90-Clustering)
 6. [How can the environment be set up for Machine Learning training?](https://github.com/Data-Team23/SPC-Grafeno/wiki/6.-How-can-the-environment-be-set-up-for-Machine-Learning-training%3F)
